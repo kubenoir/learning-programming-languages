@@ -1,0 +1,138 @@
+/* Globális alapbeállítások */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ebebeb;
+    color: #222222;
+    margin: 0;
+    padding: 20px 0;
+    line-height: 1.5;
+}
+
+/* Fő keret: maximum 900px szélesség, középre igazítva */
+.outer-wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #e5e8ec;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Fejléc: sötétebb kékesszürke háttér, nagybetűs, középre igazított */
+header {
+    background-color: #2f3e4e;
+    color: #ffffff;
+    text-align: center;
+    padding: 35px 20px 25px 20px;
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+    font-size: 1.8rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+header .motto {
+    margin: 0;
+    font-size: 0.95rem;
+    font-style: italic;
+    color: #dcdcdc;
+}
+
+/* Tartalmi rész */
+main {
+    padding: 30px 20px;
+}
+
+/* Fehér tartalomdoboz lekerekített sarkokkal és árnyékkal */
+.content-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 35px 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Filmposzter középre helyezése, lekerekítés, árnyék */
+.poster-container {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.poster {
+    width: 220px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Táblázat formázása */
+.movie-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+.movie-table td {
+    padding: 10px 15px;
+    border: 1px solid #e0e0e0;
+    font-size: 0.95rem;
+}
+
+/* Bal oldali oszlop szürke háttérrel és félkövér szöveggel */
+.movie-table td:first-child {
+    background-color: #f2f2f2;
+    font-weight: bold;
+    width: 30%;
+    color: #111111;
+}
+
+/* Jobb oldali oszlop fehér háttérrel */
+.movie-table td:last-child {
+    background-color: #ffffff;
+    color: #333333;
+}
+
+/* Rövid leírás szekció */
+.description-section h2 {
+    font-size: 1.3rem;
+    margin-top: 0;
+    margin-bottom: 12px;
+    color: #111111;
+}
+
+.description-section p {
+    margin: 0 0 25px 0;
+    color: #333333;
+    font-size: 0.95rem;
+}
+
+/* IMDb link középre igazítva */
+.link-container {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.imdb-link {
+    color: #007bc7;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: color 0.2s ease;
+}
+
+.imdb-link:hover {
+    color: #ff6600;
+    text-decoration: underline;
+}
+
+/* Lábléc */
+footer {
+    text-align: center;
+    padding: 15px 20px 25px 20px;
+    font-size: 0.85rem;
+    color: #666666;
+}
