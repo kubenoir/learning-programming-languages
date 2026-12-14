@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=80"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "babfelismero"
+version = "1.0.0"
+description = "Babnövény-levelek betegségeinek felismerése képről: tanítás, export és kiszolgálás"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+# Az alapcsomag csak a kiszolgáláshoz kell (PyTorch nélkül)
+dependencies = [
+    "numpy==2.5.5",
+    "pillow==13.0.0",
+    "onnxruntime==1.32.0",
+    "fastapi==0.168.0",
+    "uvicorn==0.56.0",
+    "python-multipart==0.0.34",
+]
+
+[project.optional-dependencies]
+# Tanításhoz és exporthoz
+tanitas = [
+    "torch==2.15.0",
+    "torchvision==0.29.2",
+    "timm==1.0.32",
+    "datasets==5.2.0",
+    "mlflow==3.18.1",
+    "onnx==1.23.2",
+    "onnxscript==0.7.2",
+    "scikit-learn==1.10.0",
+]
+# Fejlesztéshez: tesztek és kódellenőrzés
+dev = [
+    "pytest==9.2.0",
+    "httpx==0.29.0",
+    "onnx==1.23.2",
+    "ruff==0.17.7",
+]
+
+[project.scripts]
+babfelismero-adat = "babfelismero.adat:main"
+babfelismero-tanit = "babfelismero.tanitas:main"
+babfelismero-ertekel = "babfelismero.ertekeles:main"
+babfelismero-export = "babfelismero.export:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

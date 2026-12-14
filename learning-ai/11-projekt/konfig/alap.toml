@@ -1,0 +1,23 @@
+# A tanítás beállításai. Egy kísérlethez ne a kódot írd át, hanem másold ezt a fájlt és módosítsd.
+
+[adat]
+mappa = "../../adat/babok"       # a konfigurációs fájlhoz képest; a 04. lépés vagy a babfelismero-adat hozza létre
+meret = 224
+atmeretezes = 256
+
+[modell]
+architektura = "resnet18.a1_in1k" # timm-név, vagy "babcnn" a saját, nulláról tanított hálóhoz
+elotanitott = true
+
+[tanitas]
+korszakok = 8
+koteg = 32
+lr = 1e-3                         # a 08. lépés kísérletei alapján
+sulycsokkentes = 1e-4
+mag = 0
+munkafolyamatok = 4
+
+[kimenet]
+mappa = "../kimenet"
+mlflow_uri = "sqlite:///mlflow.db" # üresen hagyva nincs kísérletkövetés
+kiserlet = "babfelismero"
