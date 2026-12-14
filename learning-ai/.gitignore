@@ -1,0 +1,22 @@
+# Virtuális környezet és gyorsítótárak
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Letöltött adat és tanítás közben keletkező fájlok (újra előállíthatók)
+adat/
+babok/
+*.pt
+*.onnx
+*.onnx.data
+mlruns/
+mlflow.db
+
+# Futási naplók és tanítás közben írt mérések
+*.log
+tanitasi_naplo.json
+09-exportalas-onnx/bab.json
+mlartifacts/
+11-projekt/kimenet/

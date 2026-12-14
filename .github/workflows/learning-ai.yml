@@ -1,0 +1,32 @@
+# A learning-ai/11-projekt folyamatos ellenőrzése: kódstílus és tesztek minden változtatásnál.
+# Tanítás nem fut itt: az GPU-t és adatot igényel, külön, kézzel indított folyamat.
+name: learning-ai projekt
+
+on:
+  push:
+    paths: ["learning-ai/11-projekt/**", ".github/workflows/learning-ai.yml"]
+  pull_request:
+    paths: ["learning-ai/11-projekt/**", ".github/workflows/learning-ai.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  ellenorzes:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: learning-ai/11-projekt
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+      - name: Telepítés (CPU-s PyTorch-csal, hogy kisebb legyen)
+        run: pip install -e ".[tanitas,dev]" --extra-index-url https://download.pytorch.org/whl/cpu
+      - name: Kódstílus
+        run: |
+          ruff check .
+          ruff format --check .
+      - name: Tesztek
+        run: pytest -q
