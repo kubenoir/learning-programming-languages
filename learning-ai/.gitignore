@@ -18,3 +18,5 @@ mlflow.db
 *.log
 tanitasi_naplo.json
 09-exportalas-onnx/bab.json
+mlartifacts/
+11-projekt/kimenet/
