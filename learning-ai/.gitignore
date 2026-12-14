@@ -13,3 +13,8 @@ babok/
 *.onnx.data
 mlruns/
 mlflow.db
+
+# Futási naplók és tanítás közben írt mérések
+*.log
+tanitasi_naplo.json
+09-exportalas-onnx/bab.json
