@@ -195,3 +195,7 @@ A konfigurációban is volt egy hiba: a relatív utak a konfigurációs fájl ma
 2. Írj tesztet, amely ellenőrzi, hogy az `export.py` hibát dob, ha az ONNX-modell eltér a PyTorch-modelltől.
 3. Add hozzá a 09. lépés INT8-kvantálását egy `babfelismero-kvantal` paranccsal, és a szolgáltatásban egy környezeti változóval lehessen választani.
 4. Vezess be adatverziózást DVC-vel, és a `make tanit` előtt ellenőrizd, hogy az adat ujjlenyomata megegyezik-e a várt értékkel.
+
+## Tovább
+
+A projekt kész. A [12. lépésben](../12-hiperparameter-kereses/) a 08. lépés kísérletkövetésére építve automatikusan keresünk jobb beállításokat.
