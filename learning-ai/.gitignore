@@ -20,3 +20,6 @@ tanitasi_naplo.json
 09-exportalas-onnx/bab.json
 mlartifacts/
 11-projekt/kimenet/
+
+# A 15. lépés Gradio-gyorsítótára
+.gradio/

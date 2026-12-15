@@ -1,4 +1,4 @@
-# A 01–10. lépés függőségei, rögzített verziókkal (Python 3.14, 2026. december)
+# A 01–10. és a 12–15. lépés, valamint a nyelvi-modell ív függőségei, rögzített verziókkal (Python 3.14, 2026. december)
 numpy==2.5.5
 matplotlib==3.11.2
 scikit-learn==1.10.0
@@ -16,3 +16,11 @@ uvicorn==0.56.0
 python-multipart==0.0.34
 httpx==0.29.0
 pytest==9.2.0
+# 12–15. lépés
+optuna==5.1.0
+scipy==1.18.1
+gradio==6.33.0
+gradio_client==2.7.2
+# nyelvi-modell ív
+tokenizers==0.23.3
+tiktoken==0.14.0
