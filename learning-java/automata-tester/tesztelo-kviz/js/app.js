@@ -50,17 +50,12 @@
     return esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
   }
 
-  // Forrás-hivatkozás: melyik PDF hányadik oldalán található a megoldás
-  const PDF_DIR = 'elmelet/';
+  // Forrás-hivatkozás: melyik PDF hányadik oldalán található a megoldás (a PDF-ek nincsenek a projekthez mellékelve)
   function sourceHtml(q) {
     const src = Array.isArray(q.source) ? q.source.filter(s => s && s.file) : [];
     if (!src.length) return '';
-    const links = src.map(s => {
-      const href = PDF_DIR + encodeURIComponent(s.file) + (s.page ? '#page=' + s.page : '');
-      const label = s.file + (s.page ? ', ' + s.page + '. oldal' : '');
-      return '<a href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(label) + '</a>';
-    });
-    return '<div class="source">📄 Megoldás a tananyagban: ' + links.join(' · ') + '</div>';
+    const labels = src.map(s => esc(s.file + (s.page ? ', ' + s.page + '. oldal' : '')));
+    return '<div class="source">📄 Megoldás a tananyagban: ' + labels.join(' · ') + '</div>';
   }
 
   const KW = {

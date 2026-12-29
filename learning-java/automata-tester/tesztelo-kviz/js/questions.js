@@ -1,4 +1,4 @@
-// Kérdésbank – kizárólag az elmelet/ mappában lévő tananyag PDF-ek alapján.
+// Kérdésbank – kizárólag a tananyag PDF-ek alapján (a PDF-ek nincsenek a projekthez mellékelve).
 // Formátum: {id, topic, subtopic, type: single|multi|truefalse, question, code?, options[], answer[] (0-tól), explanation, source[{file, page}]}
 window.QUESTIONS = [
   {"id": "teszt-001", "topic": "teszt", "subtopic": "CTFL alapok", "type": "single", "question": "Melyik teszttevékenység munkatermékei a tesztnaplók és a hibajelentések?", "options": ["Tesztvégrehajtás", "Tesztelemzés", "Tesztmegvalósítás", "Tesztlezárás"], "answer": [0], "explanation": "A tesztvégrehajtás feladata a tesztek futtatása a tesztelési ütemterv szerint; munkatermékei a tesztnaplók és a hibajelentések.", "source": [{"file": "Tesztautomatizalas_teljes.pdf", "page": 2}]},
