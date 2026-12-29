@@ -21,7 +21,6 @@ index.html        – oldal
 css/style.css     – stílusok
 js/app.js         – alkalmazáslogika
 js/questions.js   – kérdésbank (window.QUESTIONS)
-.nojekyll         – GitHub Pages: Jekyll feldolgozás kikapcsolása
 ```
 
 ## Futtatás helyben
