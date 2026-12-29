@@ -26,12 +26,16 @@ projekthez mellékelt Maven Wrapper (`mvnw`) használható.
 - **Parancssorból, telepített Maven-nel:** `mvn clean test`
 - **Parancssorból, Maven nélkül (wrapper):** `./mvnw clean test` (macOS / Linux), `mvnw.cmd clean test` (Windows)
 - **Docker:** `docker compose up --build` (lásd [docs/07](docs/07-futtatas-docker.md))
-- **GitHub-on kézzel:** *Actions → maven tests → Run workflow*
+- **GitHub-on kézzel:** *Actions → maven tests → Run workflow* (csak önálló repóként, lásd lent)
 
 ### Automata futtatás
 
-A GitHub Actions a `.github/workflows/maven-tests.yml` workflow szerint minden `push` és
-`pull request` esetén (`main` / `master` ág) automatikusan lefuttatja a teszteket headless
+Ebben a repóban a `.github/workflows/maven-tests.yml` workflow nem fut le, mert a GitHub csak a
+repó gyökerében lévő `.github/workflows/` mappát olvassa.
+
+Ha a projekt önálló repó (ez a mappa a repó gyökere), a workflow `push` esetén a `main`,
+`develop`, `feature/**`, `release/**` és `hotfix/**` ágakon, valamint a `v*.*.*` tageken,
+`pull request` esetén a `main` és `develop` ágon automatikusan lefuttatja a teszteket headless
 Chrome-mal, és a `surefire-reports` mappát artifactként feltölti.
 
 A teszteredmények a `target/surefire-reports` mappában találhatók. A vezetői összefoglaló a
