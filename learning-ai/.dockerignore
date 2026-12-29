@@ -1,0 +1,5 @@
+.venv
+adat
+**/__pycache__
+**/*.pt
+mlruns

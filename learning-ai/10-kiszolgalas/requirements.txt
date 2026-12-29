@@ -1,0 +1,7 @@
+# Csak a kiszolgáláshoz kell: PyTorch nélkül (a konténer így kb. tizedakkora)
+numpy==2.5.5
+pillow==13.0.0
+onnxruntime==1.32.0
+fastapi==0.168.0
+uvicorn==0.56.0
+python-multipart==0.0.34

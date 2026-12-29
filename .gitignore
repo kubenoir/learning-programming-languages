@@ -1,0 +1,9 @@
+.DS_Store
+
+# Installed dependencies
+learning-react/live-chat/node_modules/
+
+# Kivy log files
+learning-python/gui/kivy/*.configuracio/logs/kivy_*.txt
+learning-python/gui/kivy/szamologep/config/logs/kivy_*.txt
+learning-python/gui/kivy/szamologepconfig/logs/kivy_*.txt
