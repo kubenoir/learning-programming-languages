@@ -29,4 +29,4 @@ Hiba után: `target/screenshots/DemoFailureTest_..._<időbélyeg>.png` és `.htm
 ## Továbbfejlesztési feladat
 1. Mentsd el a böngésző konzol-naplóját is (`driver.manage().logs().get("browser")`).
 2. Készíts képernyőképet sikeres tesztnél is, ha egy rendszer-tulajdonság ezt kéri.
-3. Csatold a képernyőképet CI-ban artifactként (lásd a gyökér `.github/workflows/ci.yml`).
+3. Csatold a képernyőképet CI-ban artifactként (`actions/upload-artifact`). Ehhez a projekthez nincs workflow; mintának nézd meg az OrangeHRM-projekt 10. lépésének [`maven-tests.yml`](../../orangehrm-lepesrol-lepesre/step10-docker-ci-wrapper/.github/workflows/maven-tests.yml) fájlját. A GitHub a workflow-t csak a repó gyökerében lévő `.github/workflows/` mappából futtatja.

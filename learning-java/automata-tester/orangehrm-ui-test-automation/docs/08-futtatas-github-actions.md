@@ -1,8 +1,14 @@
 # Tesztek futtatása — automatizált mód (GitHub Actions)
 
-A `.github/workflows/maven-tests.yml` workflow a következő eseményekre indul: `push` és
-`pull_request` a `main` / `master` ágra, illetve kézzel (**Actions → Run workflow**,
-`workflow_dispatch`).
+Ebben a repóban a `.github/workflows/maven-tests.yml` workflow nem fut le, mert a GitHub csak a
+repó gyökerében lévő `.github/workflows/` mappát olvassa.
+
+Ha a projekt önálló repó (ez a mappa a repó gyökere), a workflow a következő eseményekre indul:
+
+- `push` a `main`, `develop`, `feature/**`, `release/**` és `hotfix/**` ágakra, valamint a
+  `v*.*.*` tagekre
+- `pull_request` a `main` és `develop` ágra
+- kézzel (**Actions → maven tests → Run workflow**, `workflow_dispatch`)
 
 Lépései:
 
